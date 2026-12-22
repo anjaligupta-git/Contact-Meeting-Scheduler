@@ -1,17 +1,43 @@
 # Contact Meeting Scheduler
 
-A Python desktop application for managing contacts and scheduling meetings using Tkinter and SQLite.
+A Python desktop application for organizing contacts and scheduling meetings with Tkinter and SQLite.
 
-## Project overview
+## Features
 
-The project aims to provide a simple desktop interface for organizing contact information and planning meetings. Tkinter provides the graphical interface, while SQLite supports local data storage.
+- Add, view and delete contacts
+- Schedule and delete meetings linked to contacts
+- Browse meetings in a monthly calendar
+- Receive in-app reminders for meetings starting within 15 minutes while the dashboard is open
 
-## Technology stack
+## Run locally
 
-- Python
-- Tkinter
-- SQLite
+Install Python 3 with Tkinter support, then open a terminal in the project folder.
 
-## Project status
+```powershell
+python main.py
+```
 
-The repository is being set up. Application source files and run instructions will be added as the project develops.
+Use the sign-up option on the login screen to create a local account. The application creates `app.db` in the project folder on first launch.
+
+## Tests
+
+```powershell
+python -m unittest test_scheduler
+```
+
+## Project files
+
+| File | Purpose |
+| --- | --- |
+| `main.py` | Desktop dashboard and calendar |
+| `login.py` | Login and sign-up screen |
+| `database.py` | SQLite initialization |
+| `contacts.py` | Contact operations |
+| `meetings.py` | Meeting operations and reminders |
+| `notifications.py` | In-app reminder popup |
+| `test_scheduler.py` | Database operation tests |
+
+## Data
+
+Database files are created locally and are excluded from Git. Deleting a contact also deletes its scheduled meetings.
+
